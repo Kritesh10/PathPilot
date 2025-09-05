@@ -182,7 +182,7 @@ export default function Index() {
                   value={resume}
                   onChange={(e) => setResume(e.target.value)}
                   placeholder="Paste resume or bullet skills (e.g., Python, React, SQL, ML, Figma)"
-                  className="min-h-36"
+                  className="min-h-[9rem]"
                 />
               </div>
 
