@@ -1,3 +1,4 @@
+import TestSupabase from "../TestSupabase";
 import { useMemo, useRef, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -132,6 +133,7 @@ export default function Index() {
 
   return (
     <div className="relative">
+      <TestSupabase />
       {/* Hero */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0 -z-10 bg-[radial-gradient(1200px_600px_at_80%_-10%,hsl(258_90%_60%/.15),transparent),radial-gradient(800px_400px_at_10%_10%,hsl(262_83%_72%/.18),transparent)]" />
